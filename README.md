@@ -4,7 +4,7 @@ SIGNA BISINDO Translate Sign Video-to-Text
 
 The Deep Learning model used in this application was developed separately and is available in the following repository:
 
-- **Deep Learning Model:https://github.com/aridwann/deeplearning-gru-bisindo
+- Deep Learning Model: https://github.com/aridwann/deeplearning-gru-bisindo
 
 ## Tech Stack
 
