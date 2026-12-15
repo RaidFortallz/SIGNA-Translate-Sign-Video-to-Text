@@ -1,5 +1,5 @@
-SIGNA BISINDO Translate Sign Video-to-Text
-
+**SIGNA BISINDO Translate Sign Video-to-Text
+**
 ## Related Repositories
 
 The Deep Learning model used in this application was developed separately and is available in the following repository:
